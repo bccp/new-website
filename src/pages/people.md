@@ -79,6 +79,7 @@ Founded in 2007 by Nobel laureate [George Smoot](https://aether.lbl.gov/), who s
 - Henry Liu
 - Lia Lubit
 - Liam Parker
+- Julien Tang
 - Jannik Truong
 - Tian Xiao
 
