@@ -54,7 +54,7 @@ The Nancy Grace Roman Space Telescope is a NASA infrared observatory designed to
 
 ![Euclid mission logo](/images/research/euclid_logo.png)
 
-## [Euclid](https://www.esa.int/Science_Exploration/Space_Science/Euclid)
+## [Euclid](https://www.esa.int/missions/about-us/directorates/science/euclid)
 
 ESA's Euclid space telescope is mapping billions of galaxies across more than one-third of the sky to trace the geometry and growth of large-scale structure over cosmic time. Measurements of weak gravitational lensing and galaxy clustering will probe dark matter, dark energy, gravity, and the expansion history of the universe.
 
