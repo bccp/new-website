@@ -33,7 +33,7 @@ Founded in 2007 by Nobel laureate [George Smoot](https://aether.lbl.gov/), who s
 - [David Schlegel](https://djschlegel.wordpress.com/)
 - [Toki Suzuki](https://sites.google.com/lbl.gov/asuzuki/home)
 - [Clara Vergès](https://claraverges.github.io/)
-- [Martin White](https://w.astro.berkeley.edu/~mwhite/)
+- [Martin White](https://physics.berkeley.edu/people/faculty/martin-white)
 
 ## Current BCCP Postdoctoral Fellows
 
