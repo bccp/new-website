@@ -177,7 +177,9 @@ Founded in 2007 by Nobel laureate [George Smoot](https://aether.lbl.gov/), who s
 - Parker Fagrelius
 - Hannah Fakhouri
 - Matt George
+- Jiashu Han
 - Nick Hand
+- Siyu He
 - Benjamin Horowitz
 - Nicholas Huang
 - Eric Huff
