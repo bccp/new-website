@@ -4,7 +4,7 @@ title: "Jobs"
 description: "Postdoctoral fellowships and other opportunities in Berkeley cosmology."
 ---
 
-## Current Announcements (Fall 2026)
+## Current Announcements
 
 The 2026 application deadlines for the Berkeley Center for Cosmological Physics (BCCP) Postdoctoral Fellowship and the Owen Chamberlain Fellowship at Berkeley Lab have passed. Please check back in the fall for the new ads, and keep an eye on the [AAS Job Register](https://jobregister.aas.org/).
 
