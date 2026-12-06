@@ -100,9 +100,11 @@ Founded in 2007 by Nobel laureate [George Smoot](https://aether.lbl.gov/), who s
 - Sudeep Das
 - Roger de Belsunce
 - Tijmen de Haan
+- Elena de la Hoz
 - Joseph DeRose
 - Enea Di Dio
 - Josh Dillon
+- Josquin Errard
 - Aaron Ewall-Wice
 - Xiao Fang
 - Yu Feng
