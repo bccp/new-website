@@ -237,22 +237,18 @@ article details[open] > ul { padding-bottom: 12px; }
 /* Fit the observed CMB patch to the curved upper segment of the illustration. */
 .page-research p:has(img[src$="/theory-emblem.webp"]) {
   display: grid;
-  width: min(100%, 135px);
-  margin-inline: auto;
   & img {
     grid-area: 1 / 1;
-    width: 100%;
-    margin: 0;
+    transform: scale(1.05);
   }
   & img:last-child {
     clip-path: polygon(0 0, 100% 0, 100% 17.6%, 84% 17.6%, 76% 18.2%, 68% 19.7%, 60% 22.2%, 50% 26.8%, 40% 32.7%, 30% 39.4%, 20% 46.6%, 12% 54.1%, 5% 62.6%, 0 70%);
     border-radius: 50%;
-    transform: scale(.965);
-    transform-origin: 50% 50%;
+    transform: scale(1.013);
   }
 }
 /* Keep source photos intact and crop only the displayed badges. */
-.page-research p:has(img:is([src*="/huan-tran."], [src*="/uh-22m."])) {
+.page-research p:has(img:is([src$="/theory-emblem.webp"], [src*="/huan-tran."], [src*="/uh-22m."])) {
   width: min(100%, var(--badge-size));
   aspect-ratio: 1;
   margin-inline: auto;
@@ -316,7 +312,6 @@ article details[open] > ul { padding-bottom: 12px; }
   .page-research p + p:has(img) + h3 { margin-top: 0; }
   .page-research img { width: 125px; max-height: 100px; margin: 0 auto 18px; }
   .page-research p:has(img) { margin-bottom: 18px; }
-  .page-research p:has(img[src$="/theory-emblem.webp"]) { width: 100px; }
   .page-research img[src$="/des-survey.jpg"] { width: 113px; }
 }
 @media (max-width: 385px) {
