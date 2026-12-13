@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Icons from "./Icons.astro";
 
 interface Props {
   title: string;
@@ -22,7 +23,7 @@ const withBase = (path: string) => `${base}${path}`;
 const normalizedCurrentPath = currentPath.startsWith(`${base}/`)
   ? currentPath.slice(base.length) || "/"
   : currentPath;
-const isCurrentPage = (href: string) => href === "/" ? normalizedCurrentPath === "/" : normalizedCurrentPath === href;
+const isCurrentPage = (href: string) => href === "/" ? normalizedCurrentPath === "/" : normalizedCurrentPath.replace(/\/?$/, "/") === href;
 ---
 
 <!doctype html>
@@ -35,16 +36,18 @@ const isCurrentPage = (href: string) => href === "/" ? normalizedCurrentPath ===
     <title>{title} | BCCP</title>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href={withBase("/")} aria-label="BCCP home">
-          <img
-            src={withBase("/images/logo_108.png")}
-            alt="Berkeley Center for Cosmological Physics"
-          />
+    <a class="skip" href="#main">Skip to main content</a>
+    <Icons />
+    <header>
+      <div class="wrap masthead">
+        <a href={withBase("/")} aria-label="Berkeley Center for Cosmological Physics home">
+          <img class="brand" src={withBase("/images/bccp.svg")} alt="Berkeley Center for Cosmological Physics" width="553" height="117" />
         </a>
-        <nav class="nav" aria-label="Primary navigation">
+        <button hidden type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <svg class="open" aria-hidden="true"><use href="#Menu"/></svg>
+          <svg class="close" aria-hidden="true"><use href="#X"/></svg>
+        </button>
+        <nav id="nav" aria-label="Primary">
           {nav.map((item) => (
             <a href={withBase(item.href)} aria-current={isCurrentPage(item.href) ? "page" : undefined}>
               {item.label}
@@ -53,18 +56,33 @@ const isCurrentPage = (href: string) => href === "/" ? normalizedCurrentPath ===
         </nav>
       </div>
     </header>
-    <main class="main" id="main-content">
-      <slot />
-    </main>
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <span>Contents © 2026 BCCP</span>
-        <span>
-          Berkeley Center for Cosmological Physics
-          <a href="https://dap.berkeley.edu/get-help/report-web-accessibility-issue">Accessibility</a>
-          <address>Campbell Hall 341, University of California, Berkeley, CA 94720</address>
-        </span>
+    <main id="main" tabindex="-1"><slot /></main>
+  <footer>
+    <div class="wrap">
+      <div>Berkeley Center for Cosmological Physics
+        <address>Campbell Hall 341, University of California, Berkeley, CA 94720</address>
       </div>
-    </footer>
-  </body>
+      <span>Contents &copy; 2026 BCCP &nbsp; &middot; &nbsp; <a href="https://dap.berkeley.edu/get-help/report-web-accessibility-issue">Accessibility</a></span>
+    </div>
+  </footer>
+  <script is:inline>
+    const button = document.querySelector("header button");
+    const menu = document.getElementById("nav");
+    const compact = matchMedia("(max-width: 960px)");
+    function setMenu(open) {
+      button.hidden = !compact.matches;
+      menu.hidden = compact.matches && !open;
+      button.setAttribute("aria-expanded", String(open));
+    }
+    button.onclick = () => setMenu(menu.hidden);
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && !button.hidden && !menu.hidden) {
+        setMenu(false);
+        button.focus();
+      }
+    });
+    compact.addEventListener("change", () => setMenu(false));
+    setMenu(false);
+  </script>
+</body>
 </html>

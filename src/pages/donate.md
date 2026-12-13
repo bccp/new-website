@@ -1,19 +1,23 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "Donate"
-description: "Support BCCP research, education, visitors, workshops, and students."
+description: "Support the future of cosmology at Berkeley."
 ---
 
 ## BCCP Partner Fund
 
-![Sather Gate, the green and white ornamental entrance to the UC Berkeley campus, with students walking through it on a sunny day.](/images/sather-gate.jpg)
+<!-- Public domain, Carol M. Highsmith, Library of Congress, 2012.
+https://commons.wikimedia.org/wiki/File:Sather_Gate_at_University_of_California,_Berkeley,_California_LCCN2013633500_(edited).jpg -->
+![Sather Gate framing a tree-lined walkway on the UC Berkeley campus.](/images/sather-gate-highsmith.jpg)
 
-Unlocking the mysteries of the universe is an exciting scientific challenge, and it depends on visionary funders who are willing to invest in the future of science. As a partner of BCCP, you can help us illuminate the infrastructure of the universe and nurture the next generation of promising scientists.
+Few discoveries have transformed our understanding of the universe as profoundly as the detection of tiny fluctuations in the cosmic microwave background and the discovery that the expansion of the universe is accelerating. Both have deep roots in Berkeley and were recognized with Nobel Prizes in Physics.
 
-The very human desire to know, to understand, to be part of a grand intellectual journey is motivating a remarkable quest. The concentration of talent at BCCP is dedicated to teaching as well as research. This creates a unique opportunity to involve today's educators in engaging and inspiring the next generation of physicists, engineers, mathematicians, teachers, and citizen-scientists.
+The questions that emerge from these discoveries are among the most compelling in modern science. What is the nature of dark matter and dark energy? What happened in the earliest moments of the universe? Are the fundamental laws of physics as we understand them complete?
 
-An investment in BCCP is not only an investment in the future of cosmology. It also means creating a model of inquiry that can usher in a new era of 21st century science - with the utility and power to solve very complex problems. Having pioneered data analysis procedures for extremely large data sets, cosmological methodologies have great potential for many other data intensive fields. Cosmology research created an enormous impact on many disciplines - seeding advances in mathematics, chemistry, engineering, physics, astronomy, particle physics, and biology.
+At BCCP, we bring together theorists, experimentalists and observers to pursue these questions. Our researchers play leading roles in major international collaborations, develop new instruments and pioneer computational and statistical methods that extend well beyond cosmology.
 
-BCCP's frontier research and education depends on private philanthropy from UC Berkeley alumni and friends, corporations, and foundations. Gifts to Berkeley play an essential role both in sustaining fundamental traditions of excellence and in moving the University forward decisively.
+Equally important is our commitment to educating the next generation of scientists. Graduate students and postdoctoral researchers work alongside internationally recognized scientists in an environment that encourages intellectual independence, collaboration and ambitious research.
+
+Private philanthropy gives us the flexibility to pursue bold ideas, attract exceptional young scientists and bring researchers from around the world to Berkeley. A gift to the BCCP Partner Fund is an investment in the future of fundamental science.
 
 To make a donation, please contact the BCCP Director, Uroš Seljak, at [useljak@berkeley.edu](mailto:useljak@berkeley.edu) or the BCCP Administrative Assistant, Maria Feng, at [mariafeng@berkeley.edu](mailto:mariafeng@berkeley.edu).

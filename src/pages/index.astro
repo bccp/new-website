@@ -1,36 +1,38 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Campanile from "../layouts/Campanile.astro";
 
+const icons = ["Telescope", "Users", "CalendarDays", "BriefcaseBusiness", "MapPin", "HeartHandshake"];
 const cards = [
   {
     title: "Research",
     href: "/research/",
-    text: "Projects led by BCCP scientists and collaborations with substantial BCCP involvement."
+    text: "From fundamental theory to cosmological observations."
   },
   {
     title: "People",
     href: "/people/",
-    text: "Faculty, scientists, postdocs, students, visitors, alumni, and administrators."
+    text: "Our scientific community, past and present."
   },
   {
     title: "Events",
     href: "/events/",
-    text: "Seminars, lunches, workshops, and center events."
+    text: "Seminars, workshops and scientific meetings."
   },
   {
     title: "Jobs",
     href: "/jobs/",
-    text: "Postdoctoral fellowships and other opportunities in Berkeley cosmology."
+    text: "Research opportunities and fellowships."
   },
   {
     title: "Visiting",
     href: "/visiting/",
-    text: "Information about the BCCP visitor program and past visitors."
+    text: "The BCCP visiting scholars program."
   },
   {
     title: "Donate",
     href: "/donate/",
-    text: "Ways to support research, visitors, workshops, and students at BCCP."
+    text: "Support the future of cosmology at Berkeley."
   }
 ];
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -41,33 +43,31 @@ const withBase = (path: string) => `${base}${path}`;
   title="Berkeley Center for Cosmological Physics"
   description="BCCP focuses on understanding the origin and evolution of the universe through observations, experiments, theory, and simulation."
 >
-  <section class="section hero">
-    <div>
-      <div class="eyebrow">Berkeley Center for Cosmological Physics</div>
-      <h1>Understanding the origin and evolution of the universe.</h1>
-      <p class="lead">
-        BCCP is a joint center of <a href="https://www.berkeley.edu/">UC Berkeley</a> and <a href="https://www.lbl.gov/">Lawrence Berkeley National Laboratory</a>,
-        bringing together researchers to answer fundamental questions in cosmology.
-      </p>
-      <p>
-        Our programs define the observations, experiments, concepts, and simulations needed to do so.
-        By combining experiment, computation, and theory, we aim to build an accurate, reliable model
-        of the cosmos and test it against observations.
-      </p>
-    </div>
-    <figure class="hero-media">
-      <img src={withBase("/images/campanile-sunset.jpg")} alt="The UC Berkeley Campanile at sunset, rising above the campus and trees with the hazy San Francisco Bay and a bridge in the distance" />
-    </figure>
-  </section>
-
-  <section class="section">
-    <div class="quick-grid">
-      {cards.map((card) => (
-        <a class="quick-card" href={withBase(card.href)}>
-          <h2>{card.title}</h2>
-          <p>{card.text}</p>
-        </a>
-      ))}
-    </div>
-  </section>
+    <section class="sky" aria-labelledby="title">
+      <Campanile alt="The Berkeley Campanile at sunset with San Francisco Bay and the Golden Gate Bridge in the distance." />
+      <div class="wrap">
+        <h1 id="title">Berkeley Center <i>for</i> <br>Cosmological Physics</h1>
+        <p>Understanding the origin and evolution of the universe.</p>
+      </div>
+    </section>
+    <section class="wrap intro" aria-label="About BCCP">
+      <p>The Berkeley Center for Cosmological Physics (BCCP) is a joint research center of <a href="https://www.berkeley.edu/">UC Berkeley</a> and <a href="https://www.lbl.gov/">Lawrence Berkeley National Laboratory</a>, bringing together one of the world’s largest communities of cosmologists.</p>
+      <div>
+        <p>BCCP researchers combine theoretical physics, observations, experiments and numerical simulations to address fundamental questions about the origin of cosmic structure and the nature of dark matter and dark energy.</p>
+      </div>
+    </section>
+    <nav class="directory" aria-label="Explore BCCP">
+      <div class="wrap grid">
+        {cards.map((card, index) => (
+          <a href={withBase(card.href)}>
+            <h2>
+              <svg class="icon" aria-hidden="true"><use href={`#${icons[index]}`}/></svg>
+              {card.title}
+              <svg class="arrow" aria-hidden="true"><use href="#ArrowRight"/></svg>
+            </h2>
+            <p>{card.text}</p>
+          </a>
+        ))}
+      </div>
+    </nav>
 </BaseLayout>

@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "Jobs"
-description: "Postdoctoral fellowships and other opportunities in Berkeley cosmology."
+description: "Research opportunities and fellowships."
 ---
 
 ## Current Announcements
@@ -16,7 +16,7 @@ BCCP brings together researchers at UC Berkeley and Lawrence Berkeley National L
 
 ### The BCCP Fellowship
 
-The BCCP Fellowship is a prize postdoctoral position for early-career researchers in cosmology. Fellows carry out independent research on topics of their choosing. They work with researchers in the UC Berkeley Astronomy and Physics Departments and at Berkeley Lab, across programs that include supernovae, galaxy clustering, weak lensing, the cosmic microwave background, and theoretical astrophysics and cosmology, with a rich data-science environment. Applicants are also considered for grant-supported postdoctoral positions with BCCP members. The fellowship is advertised each fall on the [AAS Job Register](https://jobregister.aas.org/), for a start the following summer or fall.
+The BCCP Fellowship is a prize postdoctoral position for early-career researchers in cosmology. Fellows carry out independent research on topics of their choosing. They work with researchers in the UC Berkeley Astronomy and Physics Departments and at Berkeley Lab, across programs that include supernovae, galaxy clustering, weak lensing, the cosmic microwave background, and theoretical astrophysics and cosmology. Applicants are also considered for grant-supported postdoctoral positions with BCCP members. The fellowship is advertised each fall on the [AAS Job Register](https://jobregister.aas.org/), for a start the following summer or fall.
 
 ### Other UC Berkeley postdoctoral opportunities
 
@@ -30,11 +30,12 @@ Berkeley Lab opportunities include the [Owen Chamberlain Fellowship](https://www
 
 BCCP members regularly host fellows supported by the [NASA Hubble Fellowship Program](https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program), the [NSF Astronomy and Astrophysics Postdoctoral Fellowships](https://new.nsf.gov/funding/opportunities/nsf-astronomy-astrophysics-postdoctoral), and the [Brinson Prize Fellowship](https://www.stsci.edu/stsci-research/fellowships/brinson-prize-fellowship-program). We encourage you to apply to these excellent opportunities and take them to Berkeley. Please get in touch with a senior BCCP member for further guidance if you are considering an application.
 
-### Foreign fellowships
+### International fellowships
 
 BCCP also welcomes postdoctoral researchers supported by fellowships from outside the United States. Relevant programs include:
 
 - [Canada Postdoctoral Research Award](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) (Canada)
+- [JSPS Overseas Research Fellowships](https://www.jsps.go.jp/english/e-ab/index.html) (Japan)
 - [SNSF Postdoc.Mobility](https://www.snf.ch/en/XIZpfY3iVS5KRRoD/funding/careers/postdoc-mobility) (Switzerland)
 - [Marie Skłodowska-Curie Actions Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) (European Union)
 
@@ -42,8 +43,8 @@ Eligibility and host-institution requirements vary by program. Prospective appli
 
 ### Graduate students
 
-Prospective PhD students should apply to the UC Berkeley graduate program in [Physics](https://physics.berkeley.edu/academics/graduate-degree) or [Astronomy](https://astro.berkeley.edu/graduate). Current and admitted Berkeley students may contact senior BCCP members to discuss possible research projects. Eligible students are encouraged to consider the [NSF Graduate Research Fellowship Program](https://www.nsfgrfp.org/) and the [DOE Computational Science Graduate Fellowship](https://www.krellinst.org/csgf/). Post-qualifying-exam graduate students at US institutions can apply to conduct research at Berkeley Lab for 3 to 12 months through the [DOE Office of Science Graduate Student Research program](https://science.osti.gov/wdts/scgsr).
+Prospective PhD students should apply to the UC Berkeley [Physics graduate program](https://physics.berkeley.edu/academics/graduate-degree) or [Astronomy graduate program](https://astro.berkeley.edu/graduate). Current and admitted Berkeley students may contact senior BCCP members to discuss possible research projects. Eligible students are encouraged to consider the [NSF Graduate Research Fellowship Program](https://www.nsfgrfp.org/) and the [DOE Computational Science Graduate Fellowship](https://www.krellinst.org/csgf/). Post-qualifying-exam graduate students at US institutions can apply to conduct research at Berkeley Lab for 3 to 12 months through the [DOE Office of Science Graduate Student Research program](https://science.osti.gov/wdts/scgsr).
 
 ### Undergraduate students
 
-Undergraduate research opportunities are available through UC Berkeley's [Undergraduate Research Apprentice Program](https://research.berkeley.edu/urap/), Berkeley Lab's [SULI](https://education.lbl.gov/internships/suli/) and [BLUM](https://education.lbl.gov/internships/blur-2/) programs, and the [N3AS undergraduate research program](https://n3as.berkeley.edu/collaboration/undergraduates/berkeley/burn-program-description/). The UC Berkeley [Physics](https://physics.berkeley.edu/academics/undergraduate-research) and [Astronomy](https://astro.berkeley.edu/research/student-research-opportunities) departments also maintain guidance on undergraduate research and funding opportunities.
+Undergraduate research opportunities are available through UC Berkeley's [Undergraduate Research Apprentice Program](https://research.berkeley.edu/urap/), Berkeley Lab's [SULI](https://education.lbl.gov/internships/suli/) and [BLUM](https://education.lbl.gov/internships/blur-2/) programs, and the [N3AS undergraduate research program](https://n3as.berkeley.edu/collaboration/undergraduates/berkeley/burn-program-description/). The UC Berkeley [Physics undergraduate research](https://physics.berkeley.edu/academics/undergraduate-research) and [Astronomy undergraduate research](https://astro.berkeley.edu/research/student-research-opportunities) pages also provide guidance on research and funding opportunities.

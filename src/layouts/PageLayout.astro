@@ -1,31 +1,23 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import Campanile from "./Campanile.astro";
 
 interface Props {
-  title: string;
-  description?: string;
-  frontmatter?: {
-    title?: string;
-    description?: string;
-  };
+  frontmatter: { title: string; description?: string };
 }
-
-const { title, description } = Astro.props;
-const pageTitle = title ?? Astro.props.frontmatter?.title;
-const pageDescription = description ?? Astro.props.frontmatter?.description;
-const pageClass = pageTitle ? `page-${pageTitle.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}` : "";
+const { frontmatter: { title, description } } = Astro.props;
+const pageClass = "page-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 ---
 
-<BaseLayout title={pageTitle} description={pageDescription}>
-  <section class="page-hero">
-    <div class="section">
-      <h1>{pageTitle}</h1>
-      {pageDescription && <p class="lead">{pageDescription}</p>}
+<BaseLayout title={title} description={description}>
+  <section class="banner" aria-labelledby="page-title">
+    <Campanile />
+    <div class="wrap">
+      <h1 id="page-title">{title}</h1>
+      {description && <p>{description}</p>}
     </div>
   </section>
-  <section class:list={["section", "content", pageClass]}>
-    <article>
-      <slot />
-    </article>
-  </section>
+  <div class:list={["wrap", "content", pageClass]}>
+    <article><slot /></article>
+  </div>
 </BaseLayout>

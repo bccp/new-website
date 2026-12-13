@@ -1,0 +1,10 @@
+---
+import { Image } from "astro:assets";
+import sunset from "../assets/campanile-sunset.jpg";
+
+interface Props { alt?: string }
+const { alt = "" } = Astro.props;
+---
+
+<Image src={sunset} alt={alt} width={1500} format="webp" quality={82}
+  loading="eager" fetchpriority="high" />
