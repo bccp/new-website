@@ -198,6 +198,7 @@ Founded in 2007 by Nobel laureate [George Smoot](https://aether.lbl.gov/), who s
 - Clare Saunders
 - Caroline Sofiatti
 - Casey Stark
+- Alexander Steier
 - James Sullivan
 - Winston Yin
 - Byeonghee Yu
